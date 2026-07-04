@@ -1,0 +1,36 @@
+/* .head-external{
+    background-color: rgb(227, 16, 234);
+} */
+
+*{
+    margin: 0;
+    padding: 0;
+}
+h1{
+    background-color: aliceblue;
+    color: black;
+    text-transform: uppercase;
+    line-height: 26.7px;
+}
+.red{
+    width: 300px;
+    height: 200px;
+    background-color: blueviolet;
+    color: aliceblue;
+    display: inline-block;
+    margin: 10px;
+    border: 2px solid red;
+    text-transform: capitalize;
+    text-decoration: underline;
+    font-size: 10px;
+}
+
+.blue{    width: 330px;
+    height: 218px;
+    background-color: blue;
+    color: black;
+       display: inline-block;
+       margin: 10px;
+    border: 2px solid orange;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}

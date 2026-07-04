@@ -1,0 +1,52 @@
+ *
+ {
+        margin: 0;
+        padding: 0;
+ }
+
+ /* id represent by # tag */
+        #first
+        {background-color: rgb(47, 145, 184);}
+/* class represent by . tag */
+        .red 
+        {
+        color: rgb(183, 78, 12);}
+.Blue
+{   color: rgb(48, 62, 143);}
+
+.Orange
+{   color: rgb(53, 114, 124);}
+section
+{   color: rgb(128, 58, 126);}
+
+h1{   color: rgb(10, 8, 8);}
+
+        body
+        {   
+                background-color: bisque; 
+        }
+
+article
+{width: auto;
+margin: 6px ;
+color: white;
+background-image: url('Screenshot\ 2025-11-15\ 123518.png');
+background-attachment: fixed;
+background-repeat: no-repeat;
+
+}
+
+nav{
+        height: 724px;
+        width: 344px;
+margin: 6px 4px 2px 1px ;
+border:2px solid black ;
+border-radius: 9px;
+color: rgb(220, 74, 21);
+background-image: url('Screenshot\ 2025-10-04\ 110311.png'); 
+background-attachment: scroll ;
+background-size:cover;
+background-position: center;
+background-repeat:no-repeat;
+
+}
